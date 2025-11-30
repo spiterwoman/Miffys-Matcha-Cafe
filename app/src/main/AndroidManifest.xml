@@ -14,7 +14,6 @@
         <activity android:name=".CategoryActivity" />
         <activity android:name=".MenuItemDetailActivity" />
         <activity android:name=".CartActivity" />
-        <activity android:name=".CartActivity" />
         <activity android:name=".OrderSummaryActivity" />
 
         <activity
