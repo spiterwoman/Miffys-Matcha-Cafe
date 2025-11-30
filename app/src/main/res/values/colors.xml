@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core palette (match your mock) -->
+    <color name="bg_pink">#FBF1F2</color>
+    <color name="nav_pink">#FBE8EC</color>
+    <color name="accent_pink">#FBBECE</color>
+
+    <color name="bg_green">#A1CCA5</color>
+    <color name="accent_green">#8FB996</color>
+    <color name="dark_green">#2D4A2F</color>
+
+    <!-- Neutrals -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="white">#FFFFFF</color>
+</resources>
