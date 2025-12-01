@@ -18,8 +18,6 @@ public class SettingsActivity extends AppCompatActivity {
         setContentView(binding.getRoot());
 
         binding.settingsBackBtn.setOnClickListener(v -> finish());
-
-        // Bottom nav wiring
         binding.bottomNav.setSelectedItemId(R.id.nav_settings);
         binding.bottomNav.setOnItemSelectedListener(item -> {
             int id = item.getItemId();

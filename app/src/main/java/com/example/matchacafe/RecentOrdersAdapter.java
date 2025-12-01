@@ -58,11 +58,7 @@ public class RecentOrdersAdapter extends RecyclerView.Adapter<RecentOrdersAdapte
             b.img.setImageResource(o.imageRes);
             b.tvName.setText(o.name);
             b.tvDesc.setText(o.desc);
-
-            // Keep category green-ish like your screenshot by coloring just the category word
-            // (simple version: color whole meta with a “soft green” if you have one)
             b.tvMeta.setText(o.category + "  •  " + o.when);
-
             b.tvPrice.setText(String.format("$%.2f", o.price));
         }
     }

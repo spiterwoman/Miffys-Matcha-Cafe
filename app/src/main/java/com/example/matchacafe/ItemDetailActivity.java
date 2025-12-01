@@ -21,7 +21,7 @@ public class ItemDetailActivity extends AppCompatActivity {
     private long itemId = -1;
     private MenuItemEntity item;
 
-    private String selectedSize = "M"; // default size
+    private String selectedSize = "M"; //default
     private int qty = 1;
     private boolean supportsSizes = true;
 
@@ -54,7 +54,7 @@ public class ItemDetailActivity extends AppCompatActivity {
             renderQty();
         });
 
-        // Size buttons (default M)
+        // Size buttons
         b.rbM.setChecked(true);
         b.sizeGroup.setOnCheckedChangeListener((group, checkedId) -> {
             if (checkedId == R.id.rbS) selectedSize = "S";

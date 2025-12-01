@@ -14,8 +14,6 @@
         <item name="android:navigationBarColor">@color/nav_pink</item>
 
         <item name="android:windowBackground">@color/bg_pink</item>
-
-        <!-- Optional: nicer default font rendering -->
         <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
     </style>
 

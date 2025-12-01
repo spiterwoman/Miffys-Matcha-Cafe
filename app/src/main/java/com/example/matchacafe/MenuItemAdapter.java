@@ -87,7 +87,7 @@ public class MenuItemAdapter extends RecyclerView.Adapter<MenuItemAdapter.VH> {
             else b.imgItem.setImageResource(android.R.drawable.sym_def_app_icon);
             b.getRoot().setOnClickListener(v -> listener.onItemClick(item));
 
-            // Favorite button
+            // Favorite
             if (showFavoriteButton) {
                 b.btnFavorite.setVisibility(View.VISIBLE);
                 b.btnFavorite.setImageResource(

@@ -40,8 +40,6 @@
             android:textColor="@color/text_primary"
             android:textSize="18sp"
             android:textStyle="bold" />
-
-        <!-- spacer to balance the back button -->
         <View
             android:layout_width="40dp"
             android:layout_height="40dp" />
@@ -86,7 +84,7 @@
                     android:src="@drawable/miffy"/>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- App info card -->
+            <!-- App info -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -133,7 +131,7 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- About card -->
+            <!-- About -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -169,7 +167,6 @@
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Credits card (soft tint like your screenshot) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

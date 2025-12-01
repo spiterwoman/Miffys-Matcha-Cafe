@@ -62,14 +62,14 @@ public class MenuItemDetailActivity extends AppCompatActivity {
             binding.qtyText.setText(String.valueOf(qty));
         });
 
-        // Edit size buttons (favorites detail editing)
+        // Edit size buttons (favorites detail)
         binding.btnEditSize.setOnClickListener(v -> setEditMode(true));
         binding.btnCancelEdit.setOnClickListener(v -> {
             setSelectedSize(savedFavoriteSize);
             setEditMode(false);
         });
 
-        // Add to cart / Save (when editing favorite size)
+        // Add to cart/Save (when editing favorite size)
         binding.btnAddToCart.setOnClickListener(v -> {
             if (fromFavorites && editMode) {
                 final String newSize = supportsSize ? getSelectedSize() : "M";
